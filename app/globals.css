@@ -11,6 +11,7 @@
   --content-offset: 108px;
   --label-column: 72px;
   --row-gap: 24px;
+  --text-size: 14px;
 
   --ease: cubic-bezier(0.32, 0.72, 0, 1);
   --ease-duration: 420ms;
