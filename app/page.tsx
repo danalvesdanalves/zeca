@@ -42,11 +42,16 @@ export default function Page() {
                 {listing.address}
               </button>
 
-              {isOpen && (
-                <p id={descriptionId} className={styles.description}>
-                  {listing.description}
-                </p>
-              )}
+              <div
+                id={descriptionId}
+                className={styles.descriptionWrap}
+                data-open={isOpen}
+                inert={!isOpen}
+              >
+                <div className={styles.descriptionInner}>
+                  <p className={styles.description}>{listing.description}</p>
+                </div>
+              </div>
             </div>
           );
         })}

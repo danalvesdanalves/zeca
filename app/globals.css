@@ -12,6 +12,9 @@
   --label-column: 72px;
   --row-gap: 24px;
 
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-duration: 420ms;
+
   --font-wordmark: "Times New Roman", Times, serif;
   --font-ui: "Futura", "Futura PT", "Jost", "Century Gothic", "URW Gothic",
     sans-serif;
