@@ -15,9 +15,7 @@
   --ease: cubic-bezier(0.32, 0.72, 0, 1);
   --ease-duration: 420ms;
 
-  --font-wordmark: "Times New Roman", Times, serif;
-  --font-ui: "Futura", "Futura PT", "Jost", "Century Gothic", "URW Gothic",
-    sans-serif;
+  --font-serif: "Times New Roman", Times, serif;
 }
 
 * {
@@ -33,7 +31,7 @@ body {
 body {
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--font-ui);
+  font-family: var(--font-serif);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }

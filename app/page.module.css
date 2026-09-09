@@ -7,7 +7,7 @@
 
 .wordmark {
   margin: 0;
-  font-family: var(--font-wordmark);
+  font-family: var(--font-serif);
   font-weight: 700;
   font-style: italic;
   font-size: 16px;
@@ -30,7 +30,6 @@
 
 .inquire {
   grid-column: 1;
-  font-family: var(--font-ui);
   font-weight: 700;
   font-size: 12px;
   line-height: 1.2;
@@ -48,7 +47,7 @@
   border: 0;
   background: none;
   text-align: left;
-  font-family: var(--font-ui);
+  font-family: inherit;
   font-weight: 700;
   font-size: 12px;
   line-height: 1.2;
@@ -83,7 +82,6 @@
   padding-top: var(--row-gap);
   transform: translateY(-6px);
   transition: transform var(--ease-duration) var(--ease);
-  font-family: var(--font-ui);
   font-weight: 500;
   font-size: 12px;
   line-height: 1.3;
