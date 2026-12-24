@@ -22,10 +22,19 @@
   line-height: 1.2;
 }
 
-.tag {
+.signOut {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: inherit;
   font-size: var(--text-size);
   line-height: 1.2;
   color: var(--muted);
+  cursor: pointer;
+}
+
+.signOut:hover {
+  color: var(--ink);
 }
 
 .summary {

@@ -39,7 +39,11 @@ export default function DashboardPage() {
     <main className={styles.page}>
       <header className={styles.header}>
         <h1 className={styles.wordmark}>ZECA PROPERTIES</h1>
-        <span className={styles.tag}>Internal</span>
+        <form action="/api/logout" method="post">
+          <button className={styles.signOut} type="submit">
+            Sign out
+          </button>
+        </form>
       </header>
 
       <section className={styles.summary}>
