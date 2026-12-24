@@ -14,6 +14,26 @@
   --row-gap: 24px;
   --text-size: 14px;
 
+  /* Internal dashboard only. The public page does not use these. */
+  --dash-bg: #f6f6f7;
+  --surface: #ffffff;
+  --surface-muted: #fbfbfc;
+  --border: #e7e7ea;
+  --border-soft: #f0f0f2;
+  --ink-strong: #15151a;
+  --ink-soft: #6b6b73;
+  --ink-faint: #9a9aa2;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow-sm: 0 1px 2px rgba(20, 20, 30, 0.04);
+  --text-xs: 12px;
+  --text-lg: 17px;
+  --text-xl: 28px;
+  --ok-bg: #edf7f0;
+  --ok-ink: #1f7a47;
+  --warn-bg: #fdf3e8;
+  --warn-ink: #8a5a16;
+
   --ease: cubic-bezier(0.32, 0.72, 0, 1);
   --ease-duration: 420ms;
 

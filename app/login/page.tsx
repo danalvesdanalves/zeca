@@ -10,8 +10,11 @@ export const metadata: Metadata = {
 export default function LoginPage() {
   return (
     <main className={styles.page}>
-      <h1 className={styles.wordmark}>ZECA PROPERTIES</h1>
-      <LoginForm />
+      <div className={styles.card}>
+        <h1 className={styles.wordmark}>ZECA PROPERTIES</h1>
+        <p className={styles.intro}>Sign in to the internal dashboard.</p>
+        <LoginForm />
+      </div>
     </main>
   );
 }

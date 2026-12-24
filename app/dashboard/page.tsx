@@ -20,12 +20,14 @@ function Value({ children }: { children: string | null }) {
   return <>{children}</>;
 }
 
-const statusLabel = (unit: Unit): string | null =>
-  unit.status === "occupied"
-    ? "Occupied"
-    : unit.status === "vacant"
-      ? "Vacant"
-      : null;
+function Status({ unit }: { unit: Unit }) {
+  if (unit.status === null) return <span className={styles.empty}>—</span>;
+  return (
+    <span className={styles.pill} data-status={unit.status}>
+      {unit.status === "occupied" ? "Occupied" : "Vacant"}
+    </span>
+  );
+}
 
 const occupancyLabel = (units: Unit[]): string => {
   const { occupied, total } = occupancy(units);
@@ -33,15 +35,13 @@ const occupancyLabel = (units: Unit[]): string => {
 };
 
 export default function DashboardPage() {
-  const portfolioMrr = monthlyRecurringRevenue(allUnits);
-
   return (
     <>
       <section className={styles.summary}>
         <div className={styles.stat}>
           <span className={styles.statLabel}>Monthly recurring revenue</span>
           <span className={styles.statValue}>
-            <Value>{formatMoney(portfolioMrr)}</Value>
+            <Value>{formatMoney(monthlyRecurringRevenue(allUnits))}</Value>
           </span>
         </div>
         <div className={styles.stat}>
@@ -55,10 +55,10 @@ export default function DashboardPage() {
       </section>
 
       {buildings.map((building) => (
-        <section key={building.id} className={styles.building}>
-          <div className={styles.buildingHead}>
-            <h2 className={styles.address}>{building.address}</h2>
-            <div className={styles.buildingMeta}>
+        <section key={building.id} className={styles.card}>
+          <div className={styles.cardHead}>
+            <h2 className={styles.cardTitle}>{building.address}</h2>
+            <div className={styles.cardMeta}>
               <span>
                 MRR{" "}
                 <strong>
@@ -95,7 +95,9 @@ export default function DashboardPage() {
               <tbody>
                 {building.units.map((unit) => (
                   <tr key={unit.id}>
-                    <td className={styles.unit}>{unit.id}</td>
+                    <th className={styles.unit} scope="row">
+                      {unit.id}
+                    </th>
                     <td>
                       <Value>{unit.tenantName}</Value>
                     </td>
@@ -103,7 +105,7 @@ export default function DashboardPage() {
                       <Value>{formatMoney(unit.monthlyRentCents)}</Value>
                     </td>
                     <td className={styles.status}>
-                      <Value>{statusLabel(unit)}</Value>
+                      <Status unit={unit} />
                     </td>
                     <td className={styles.stripe}>
                       <Value>{unit.stripeSubscriptionId}</Value>
