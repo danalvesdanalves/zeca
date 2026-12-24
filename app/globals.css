@@ -26,9 +26,10 @@
   --radius: 12px;
   --radius-sm: 8px;
   --shadow-sm: 0 1px 2px rgba(20, 20, 30, 0.04);
-  --text-xs: 12px;
-  --text-lg: 17px;
-  --text-xl: 28px;
+  --dash-text: 13px;
+  --text-xs: 11px;
+  --text-lg: 15px;
+  --text-xl: 22px;
   --ok-bg: #edf7f0;
   --ok-ink: #1f7a47;
   --warn-bg: #fdf3e8;
