@@ -20,6 +20,18 @@ function Value({ children }: { children: string | null }) {
   return <>{children}</>;
 }
 
+function Phone({ number }: { number: string | null }) {
+  if (number == null) return <span className={styles.empty}>—</span>;
+  return (
+    <a
+      className={styles.phoneLink}
+      href={`tel:${number.replace(/[^\d+]/g, "")}`}
+    >
+      {number}
+    </a>
+  );
+}
+
 function Status({ unit }: { unit: Unit }) {
   if (unit.status === null) return <span className={styles.empty}>—</span>;
   return (
@@ -81,6 +93,9 @@ export default function DashboardPage() {
                     Unit
                   </th>
                   <th scope="col">Tenant</th>
+                  <th className={styles.tenantPhone} scope="col">
+                    Phone
+                  </th>
                   <th className={styles.rent} scope="col">
                     Rent
                   </th>
@@ -100,6 +115,9 @@ export default function DashboardPage() {
                     </th>
                     <td>
                       <Value>{unit.tenantName}</Value>
+                    </td>
+                    <td className={styles.tenantPhone}>
+                      <Phone number={unit.tenantPhone} />
                     </td>
                     <td className={styles.rent}>
                       <Value>{formatMoney(unit.monthlyRentCents)}</Value>

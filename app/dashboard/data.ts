@@ -11,6 +11,7 @@ export type UnitStatus = "occupied" | "vacant" | null;
 export type Unit = {
   id: UnitId;
   tenantName: string | null;
+  tenantPhone: string | null;
   /** Cents, matching Stripe's amount convention. */
   monthlyRentCents: number | null;
   status: UnitStatus;
@@ -27,6 +28,7 @@ export type Building = {
 const emptyUnit = (id: UnitId): Unit => ({
   id,
   tenantName: null,
+  tenantPhone: null,
   monthlyRentCents: null,
   status: null,
   stripeCustomerId: null,
@@ -42,7 +44,12 @@ const buildUnits = (overrides: UnitOverrides): Unit[] =>
  * Fill tenants in here, keyed by building id then unit.
  *
  * tenants.franklin = {
- *   "1L": { tenantName: "Jane Doe", monthlyRentCents: 220000, status: "occupied" },
+ *   "1L": {
+ *     tenantName: "Jane Doe",
+ *     tenantPhone: "(201) 555-0142",
+ *     monthlyRentCents: 220000,
+ *     status: "occupied",
+ *   },
  * };
  */
 const tenants: Record<string, UnitOverrides> = {
