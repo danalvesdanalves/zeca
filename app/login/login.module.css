@@ -8,8 +8,7 @@
 .wordmark {
   margin: 0;
   font-weight: 700;
-  font-style: italic;
-  font-size: 16px;
+  font-size: var(--text-size);
   line-height: 1.2;
 }
 
