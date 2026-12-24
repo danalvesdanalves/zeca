@@ -1,0 +1,149 @@
+.page {
+  width: 100%;
+  max-width: 900px;
+  min-height: 100vh;
+  padding: var(--page-padding);
+}
+
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: var(--row-gap);
+  border-bottom: 1px solid var(--rule);
+}
+
+.wordmark {
+  margin: 0;
+  font-weight: 700;
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.tag {
+  font-size: var(--text-size);
+  line-height: 1.2;
+  color: var(--muted);
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+  margin-top: var(--row-gap);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.statLabel {
+  font-size: var(--text-size);
+  line-height: 1.2;
+  color: var(--muted);
+}
+
+.statValue {
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.building {
+  margin-top: 48px;
+}
+
+.buildingHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.address {
+  margin: 0;
+  font-size: var(--text-size);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.buildingMeta {
+  display: flex;
+  gap: 24px;
+  font-size: var(--text-size);
+  line-height: 1.2;
+  color: var(--muted);
+}
+
+.buildingMeta strong {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.tableScroll {
+  margin-top: var(--row-gap);
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  font-size: var(--text-size);
+  line-height: 1.2;
+}
+
+.table th,
+.table td {
+  padding: 10px 12px 10px 0;
+  text-align: left;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: baseline;
+}
+
+.table th {
+  font-weight: 400;
+  color: var(--muted);
+  border-bottom-color: var(--ink);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.unit {
+  width: 64px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.rent {
+  width: 110px;
+}
+
+.status {
+  width: 110px;
+}
+
+.stripe {
+  width: 150px;
+}
+
+.empty {
+  color: var(--muted);
+}
+
+.footnote {
+  margin-top: 48px;
+  padding-top: var(--row-gap);
+  border-top: 1px solid var(--rule);
+  font-size: var(--text-size);
+  line-height: 1.3;
+  color: var(--body);
+}
