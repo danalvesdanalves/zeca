@@ -36,16 +36,7 @@ export default function DashboardPage() {
   const portfolioMrr = monthlyRecurringRevenue(allUnits);
 
   return (
-    <main className={styles.page}>
-      <header className={styles.header}>
-        <h1 className={styles.wordmark}>ZECA PROPERTIES</h1>
-        <form action="/api/logout" method="post">
-          <button className={styles.signOut} type="submit">
-            Sign out
-          </button>
-        </form>
-      </header>
-
+    <>
       <section className={styles.summary}>
         <div className={styles.stat}>
           <span className={styles.statLabel}>Monthly recurring revenue</span>
@@ -130,6 +121,6 @@ export default function DashboardPage() {
         the static figures in <code>app/dashboard/data.ts</code> rather than
         live subscriptions.
       </p>
-    </main>
+    </>
   );
 }
