@@ -17,7 +17,7 @@
   --ease: cubic-bezier(0.32, 0.72, 0, 1);
   --ease-duration: 420ms;
 
-  --font-serif: "Times New Roman", Times, serif;
+  --font-sans: Helvetica, "Helvetica Neue", Arial, sans-serif;
 }
 
 * {
@@ -33,7 +33,7 @@ body {
 body {
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
